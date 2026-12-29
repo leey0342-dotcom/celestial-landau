@@ -1,0 +1,147 @@
+===== chain =====
+positive beta: beta = [1.0464 6.6349], alpha = 0.13622584, kinematically allowed: True
+   Hessian eigenvalues [-8.62717  -0.891668 -0.026593  1.060231], formal log coefficient -0.00000000e+00-1.88066344e-31j
+   Psi_* < 0: log coefficient / scale = 0.0000-1.0000j   expected -0.0000-1.0000j
+   Psi_* > 0: log coefficient / scale = -0.0004-0.9999j   expected -0.0000-1.0000j
+   constant jump / scale = 3.1486-0.0029j   expected 3.1416-0.0000j
+one negative beta: beta = [ 1.7036 -3.2695], alpha = -1.08801854, kinematically allowed: False
+   Hessian eigenvalues [-16.513278  -0.227244   0.035926   4.339211], formal log coefficient 1.46549638e-28-0.00000000e+00j
+   Psi_* < 0: log coefficient / scale = 0.0000+0.0000j   expected 0.0000+0.0000j
+   Psi_* > 0: log coefficient / scale = 0.0000+0.0000j   expected 0.0000+0.0000j
+   constant jump / scale = -0.0000+0.0000j   expected 0.0000+0.0000j
+===== chain: passed
+
+===== channel_sums =====
+soft legs = 1, 6 cases: largest relative residual 1.63e-16, smallest |eigenvalue| 9.18e-01
+soft legs = 2, 12 cases: largest relative residual 4.48e-16, smallest |eigenvalue| 5.95e-01
+soft legs = 3, 24 cases: largest relative residual 4.60e-16, smallest |eigenvalue| 5.34e-01
+soft legs = 4, 48 cases: largest relative residual 3.88e-16, smallest |eigenvalue| 4.29e-02
+soft legs = 5, 96 cases: largest relative residual 4.45e-16, smallest |eigenvalue| 4.76e-01
+186 signed character tests
+===== channel_sums: passed
+
+===== collinear =====
+scalar tree 1/(s_123 s_4567): integral / predicted term
+   |t| = 0.004: 1.0524+0.0005j (t > 0)   0.9616+0.0005j (t < 0)
+   |t| = 0.001: 1.0133+0.0001j (t > 0)   0.9902+0.0001j (t < 0)
+   extrapolated to t = 0: 1.0002-0.0000j   0.9998+0.0000j
+gluons NMHV (--+-++++)
+   jump at |t| = 0.002: 6.2844e-21-6.0658e-21j, 0.0005: 7.5769e-21-1.8641e-21j
+   extrapolated 8.0078e-21-4.6354e-22j   recursive prediction 8.0423e-21-4.5777e-22j
+   Parke-Taylor 8.0424e-21-4.5715e-22j   relative error 0.437%
+gluons N2MHV (--+--+++)
+   jump at |t| = 0.002: -1.8768e-20+9.9424e-21j, 0.0005: -2.2333e-20+6.2317e-21j
+   extrapolated -2.3522e-20+4.9948e-21j   recursive prediction -2.3559e-20+4.9895e-21j
+   Parke-Taylor -2.3559e-20+4.9895e-21j   relative error 0.158%
+gluons MHV (-++-++++)
+   jump at |t| = 0.002: 1.1445e-21-3.9894e-21j, 0.0005: 2.8612e-22-9.9733e-22j
+   extrapolated 7.8802e-27+1.8152e-26j   recursive prediction 7.2780e-33+2.2793e-33j
+   null control, |jump| / |NMHV reference| = 2.46e-06
+gluons NMHV (---+++++), vertex A vanishes
+   jump at |t| = 0.002: -2.5707e-21+1.0256e-21j, 0.0005: -6.4269e-22+2.5641e-22j
+   extrapolated -2.8560e-26+1.9607e-26j   recursive prediction -1.7285e-31+1.4775e-31j
+   null control, |jump| / |NMHV reference| = 4.3e-06
+===== collinear: passed
+
+===== counts =====
+n = 6, propagators []: 4 critical points, expected 4
+n = 7, propagators []: 10 critical points, expected 10
+n = 8, propagators []: 20 critical points, expected 20
+n = 6, propagators [(1, 2, 3)]: 6 critical points, expected 6
+n = 7, propagators [(1, 2, 3)]: 19 critical points, expected 19
+n = 8, propagators [(1, 2, 3)]: 44 critical points, expected 44
+n = 8, propagators [(1, 2, 3, 4)]: 56 critical points, expected 56
+n = 7, propagators [(1, 2, 3), (5, 6, 7)]: 30 critical points, expected 30
+n = 8, propagators [(1, 2, 3), (6, 7, 8)]: 86 critical points, expected 86
+n = 8, propagators [(1, 2, 3), (1, 2, 3, 4)]: 88 critical points, expected 88
+
+n = 6, propagators [(1, 2, 3)]: 6 master integrals
+   denominator degree 36, 21 distinct factors, 0 with multiple matches
+   coincident points: 4
+   tangency: 2
+   wall: 15
+n = 7, propagators []: 10 master integrals
+   denominator degree 40, 30 distinct factors, 0 with multiple matches
+   wall: 30
+n = 7, propagators [(1, 2, 3)]: 19 master integrals
+   denominator degree 94, 41 distinct factors, 1 with multiple matches
+   coincident points: 6
+   tangency: 5
+   wall: 30
+n = 7, propagators [(1, 2, 3), (5, 6, 7)]: 30 master integrals
+   denominator degree 164, 53 distinct factors, 2 with multiple matches
+   coincident points: 6
+   complex three-point circle: 4
+   tangency: 13
+   wall: 30
+n = 8, propagators [(1, 2, 3, 4)]: 56 master integrals
+   denominator degree 238, 92 distinct factors, 6 with multiple matches
+   coincident points: 5
+   coincident points + wall: 3
+   tangency: 31
+   tangency + wall: 1
+   wall: 52
+n = 8, propagators [(1, 2, 3), (1, 2, 3, 4)]: 88 master integrals
+   denominator degree 466, 108 distinct factors, 6 with multiple matches
+   coincident points: 5
+   coincident points + wall: 3
+   complex three-point circle: 9
+   tangency: 38
+   tangency + wall: 1
+   wall: 52
+n = 8, propagators [(1, 2, 3), (6, 7, 8)]: 86 master integrals
+   denominator degree 404, 110 distinct factors, 7 with multiple matches
+   chain: 3
+   coincident points: 5
+   coincident points + wall: 3
+   complex three-point circle: 7
+   tangency: 39
+   wall: 53
+Checked 10 counts and 7 slices. All 455 factors matched.
+===== counts: passed
+
+===== tangency =====
+grid root: True, contact at infinity: True
+scalar exchange: channel [ 1 -1  1  1 -1 -1]
+   crossing: integral 5.174434e-11-1.832168j   prediction 0-1.832168j
+   disjoint: integral -1.832168-1.435473e-10j   prediction -1.832168
+   cut     : integral 0-0.01543546j   sum over the two common points -0-0.01543546j
+NMHV gluons: channel [ 1 -1  1  1 -1 -1]
+   crossing: integral 0.03076031-0.03976481j   prediction 0.03076031-0.03976481j
+   disjoint: integral -0.03976481-0.03076031j   prediction -0.03976481-0.03076031j
+   cut     : integral 0.0002756894-3.975196e-05j   sum over the two common points 0.0002756894-3.975196e-05j
+NMHV gravitons: channel [ 1 -1  1  1 -1 -1]
+   crossing: integral 0.5263095-0.1366226j   prediction 0.5263094-0.1366233j
+   disjoint: integral -0.1366233-0.5263086j   prediction -0.1366233-0.5263094j
+   cut     : integral 0.0001172682+0.0007698911j   sum over the two common points 0.0001172681+0.0007698911j
+===== tangency: passed
+
+===== walls =====
+scalar contact, 5 and 6 on the same side: exponent -0.40
+   side +: integral 0   prediction 0
+   side -: integral 1.58812+0j   prediction 1.58812
+scalar contact, 5 and 6 on opposite sides: exponent -0.40
+   side +: integral 0.652648+0j   prediction 0.652648
+   side -: integral 0.517944+0j   prediction 0.517944
+MHV gluons: exponent 1.40
+   side +: integral 0   prediction 0+0j
+   side -: integral -0.0102498-0.0125939j   prediction -0.0102498-0.0125939j
+NMHV gluons: exponent 1.40
+   side +: integral 0   prediction 0+0j
+   side -: integral -0.0149165-0.00641587j   prediction -0.0149165-0.00641587j
+NMHV gluons, 5 and 6 on opposite sides: exponent 1.40
+   side +: integral -0.000126679+5.50989e-05j   prediction -0.000126679+5.50988e-05j
+   side -: integral -8.13328e-05+3.53756e-05j   prediction -8.1333e-05+3.53756e-05j
+NMHV gluons, 5 and 6 adjacent: exponent 1.40
+   side +: integral 0   prediction 0
+   side -: integral 0.000151408+0.000631638j   prediction 0.000151408+0.000631637j
+NMHV gravitons: exponent 1.40
+   side +: integral 0   prediction 0+0j
+   side -: integral -1.32981-0.354401j   prediction -1.32982-0.354401j
+   KLT 123456, 561234 at cuts 1e-08, 1e-09: max error 6.54e-06, spread 7.35e-06
+phi^3: exponent 1.30
+   side +: integral 0   prediction 0
+   side -: integral 3.60343e-07+0j   prediction 3.60343e-07
+===== walls: passed
+
+all checks passed

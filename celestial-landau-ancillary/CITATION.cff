@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite Yang Li, Landau singularities of celestial amplitudes, and identify the release or commit used."
+type: software
+title: "Landau singularities of celestial amplitudes: ancillary code and data"
+authors:
+  - family-names: Li
+    given-names: Yang
+    orcid: "https://orcid.org/0000-0002-5497-2839"

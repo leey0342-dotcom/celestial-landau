@@ -1,0 +1,76 @@
+n = 6, propagators []: 4 critical points, expected 4
+n = 7, propagators []: 10 critical points, expected 10
+n = 8, propagators []: 20 critical points, expected 20
+n = 6, propagators [(1, 2, 3)]: 6 critical points, expected 6
+n = 7, propagators [(1, 2, 3)]: 19 critical points, expected 19
+n = 8, propagators [(1, 2, 3)]: 44 critical points, expected 44
+n = 8, propagators [(1, 2, 3, 4)]: 56 critical points, expected 56
+n = 7, propagators [(1, 2, 3), (5, 6, 7)]: 30 critical points, expected 30
+n = 8, propagators [(1, 2, 3), (6, 7, 8)]: 86 critical points, expected 86
+n = 8, propagators [(1, 2, 3), (1, 2, 3, 4)]: 88 critical points, expected 88
+
+n = 6, propagators [(1, 2, 3)]: 6 master integrals
+   denominator degree 36, 21 distinct factors, 0 with multiple matches
+   coincident points: 4
+   tangency: 2
+   wall: 15
+n = 7, propagators []: 10 master integrals
+   denominator degree 40, 30 distinct factors, 0 with multiple matches
+   wall: 30
+n = 7, propagators [(1, 2, 3)]: 19 master integrals
+   denominator degree 94, 41 distinct factors, 1 with multiple matches
+   coincident points: 6
+   tangency: 5
+   wall: 30
+n = 7, propagators [(1, 2, 3), (5, 6, 7)]: 30 master integrals
+   denominator degree 164, 53 distinct factors, 2 with multiple matches
+   coincident points: 6
+   complex three-point circle: 4
+   tangency: 13
+   wall: 30
+n = 8, propagators [(1, 2, 3, 4)]: 56 master integrals
+   denominator degree 238, 92 distinct factors, 6 with multiple matches
+   coincident points: 5
+   coincident points + wall: 3
+   tangency: 31
+   tangency + wall: 1
+   wall: 52
+n = 8, propagators [(1, 2, 3), (1, 2, 3, 4)]: 88 master integrals
+   denominator degree 466, 108 distinct factors, 6 with multiple matches
+   coincident points: 5
+   coincident points + wall: 3
+   complex three-point circle: 9
+   tangency: 38
+   tangency + wall: 1
+   wall: 52
+n = 8, propagators [(1, 2, 3), (6, 7, 8)]: 86 master integrals
+   denominator degree 404, 110 distinct factors, 7 with multiple matches
+   chain: 3
+   coincident points: 5
+   coincident points + wall: 3
+   complex three-point circle: 7
+   tangency: 39
+   wall: 53
+Recomputing n6_s123.json with 200 samples
+   full-degree samples: 200/200, degree 6
+   matched 6 masters and all 37 coefficients
+Recomputing n7_contact.json with 200 samples
+   full-degree samples: 200/200, degree 10
+   matched 10 masters and all 41 coefficients
+Recomputing n7_s123.json with 400 samples
+   full-degree samples: 399/400, degree 19
+   matched 19 masters and all 95 coefficients
+Recomputing n7_s123_s567.json with 600 samples
+   full-degree samples: 599/600, degree 30
+   matched 30 masters and all 165 coefficients
+Recomputing n8_s1234.json with 1500 samples
+   full-degree samples: 1492/1500, degree 56
+   matched 56 masters and all 239 coefficients
+Recomputing n8_s123_s1234.json with 1500 samples
+   full-degree samples: 1491/1500, degree 88
+   matched 88 masters and all 467 coefficients
+Recomputing n8_s123_s678.json with 1500 samples
+   full-degree samples: 1492/1500, degree 86
+   matched 86 masters and all 405 coefficients
+Recomputed 10 counts and all 1449 coefficients from the critical equations.
+Checked 10 counts and 7 slices. All 455 factors matched.

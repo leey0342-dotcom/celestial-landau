@@ -1,0 +1,12 @@
+[
+{"n": 6, "propagators": [], "critical_points": 4},
+{"n": 7, "propagators": [], "critical_points": 10},
+{"n": 8, "propagators": [], "critical_points": 20},
+{"n": 6, "propagators": [[1, 2, 3]], "critical_points": 6},
+{"n": 7, "propagators": [[1, 2, 3]], "critical_points": 19},
+{"n": 8, "propagators": [[1, 2, 3]], "critical_points": 44},
+{"n": 8, "propagators": [[1, 2, 3, 4]], "critical_points": 56},
+{"n": 7, "propagators": [[1, 2, 3], [5, 6, 7]], "critical_points": 30},
+{"n": 8, "propagators": [[1, 2, 3], [6, 7, 8]], "critical_points": 86},
+{"n": 8, "propagators": [[1, 2, 3], [1, 2, 3, 4]], "critical_points": 88}
+]
